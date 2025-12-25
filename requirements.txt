@@ -1,0 +1,11 @@
+MetaTrader5
+pandas
+numpy
+matplotlib
+openpyxl
+python-dotenv
+ta
+colorama
+openpyxl
+scipy
+colorama

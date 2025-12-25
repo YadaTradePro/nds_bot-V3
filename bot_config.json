@@ -1,0 +1,17 @@
+{
+  "bot_name": "NDS Trading Bot Pro",
+  "version": "5.0",
+  "settings": {
+    "RISK_PERCENT": 2.0,
+    "MIN_CONFIDENCE": 35.0,
+    "ENABLE_AUTO_TRADING": true,
+    "ENABLE_DRY_RUN": false,
+    "SYMBOL": "XAUUSD!",
+    "TIMEFRAME": "M15",
+    "min_atr_distance_multiplier": 1.5,
+    "atr_window": 14,
+    "swing_period": 7,
+    "adx_window": 14,
+    "ACCOUNT_BALANCE": 1000.0
+  }
+}
